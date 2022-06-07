@@ -1,5 +1,3 @@
-# Testes
-
 Os testes do pacote em python da `basedosdados` foram implementados usando o módulo [pytest](https://docs.pytest.org/en/7.1.x/contents.html). Neste documento, apresentamos convenções e padrões utilizados na nossa implementação dos testes:
 
 
