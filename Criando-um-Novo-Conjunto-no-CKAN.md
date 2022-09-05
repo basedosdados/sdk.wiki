@@ -1,6 +1,6 @@
-1. Entrar em https://basedosdados.org/ 
+1. Fazer login em https://basedosdados.org/ ou https://staging.basedosdados.org/ 
 2. Clicar em Dados e no botão azul ‘Criar Conjunto’ acima da lista de conjuntos
-3. Se o botão azul ‘Criar Conjunto’ não estiver aparecendo entrar em contato com admins do ckan para pedir permissão de adm no ckan de produção
+3. Se o botão azul ‘Criar Conjunto’ não estiver aparecendo entrar em contato com admins do ckan para pedir permissão de adm
 4. Preencher os campos ‘Nome’, ‘Título’ e ‘Descrição’ conforme nosso [manual de estilo](https://basedosdados.github.io/mais/style_data/)
 5. Para preencher ‘Owner Org’ é necessário inserir o código de id da organização. Siga esse passo a passo para descobrir esse código:
 6. Digite: https://basedosdados.org/api/3/action/organization_show?id={nome organização}
